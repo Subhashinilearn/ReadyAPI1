@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<con:soapui-project id="14035654-c3fa-4a86-a14d-6d39ae5f03b7" created="3.62.0" activeEnvironment="Default environment" encryptionMode="Not encrypted" name="TestingbySubha" projectVersion="" updated="3.62.0 2025-09-03T10:21:09Z" xmlns:con="http://eviware.com/soapui/config">
+  <con:settings/>
+  <con:interface xsi:type="con:RestService" id="cc9bf256-77e7-4098-8275-500bc1ac95dd" name="Test" type="rest_ex" wadlVersion="https://swagger.io/swagger2/specification" definitionUrl="https://api.swaggerhub.com/apis/Abhi/Test/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <con:description>test</con:description>
+    <con:settings id="a4419c26-ba2e-435e-bfb0-c836d354b6e3"/>
+    <con:definitionCache type="TEXT" rootPart="https://api.swaggerhub.com/apis/Abhi/Test/1">
+      <con:part>
+        <con:url>https://api.swaggerhub.com/apis/Abhi/Test/1</con:url>
+        <con:content>{"swagger":"2.0","info":{"version":"1","title":"Test","description":"test"},"paths":{}}</con:content>
+        <con:type>https://swagger.io/swagger2/specification</con:type>
+      </con:part>
+    </con:definitionCache>
+    <con:endpoints>
+      <con:endpoint>https://api.swaggerhub.com</con:endpoint>
+    </con:endpoints>
+  </con:interface>
+  <con:interface xsi:type="con:RestService" id="3749892d-1cd7-4999-8298-9e0527c07fbb" name="Bookstore API" type="rest_ex" wadlVersion="https://swagger.io/swagger2/specification" definitionUrl="https://api.swaggerhub.com/apis/weching/Bookstore/1.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <con:description>simple api</con:description>
+    <con:settings id="23e665e2-d519-4eb5-87c9-dbe385cf689a"/>
+    <con:definitionCache type="TEXT" rootPart="https://api.swaggerhub.com/apis/weching/Bookstore/1.0.0">
+      <con:part>
+        <con:url>https://api.swaggerhub.com/apis/weching/Bookstore/1.0.0</con:url>
+        <con:content>{"swagger":"2.0","info":{"version":"1.0.0","title":"Bookstore API","description":"simple api"},"paths":{}}</con:content>
+        <con:type>https://swagger.io/swagger2/specification</con:type>
+      </con:part>
+    </con:definitionCache>
+    <con:endpoints>
+      <con:endpoint>https://api.swaggerhub.com</con:endpoint>
+    </con:endpoints>
+  </con:interface>
+  <con:interface xsi:type="con:RestService" id="02b18ce3-c36b-4741-a231-7612da3331ba" wadlVersion="http://wadl.dev.java.net/2009/02" name="https://cataas.com" type="rest" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <con:settings id="09bc8163-b041-4787-8f2f-9e583d81d19f"/>
+    <con:definitionCache type="TEXT" rootPart=""/>
+    <con:endpoints>
+      <con:endpoint>https://cataas.com</con:endpoint>
+    </con:endpoints>
+    <con:resource name="Cats" path="/api/cats" id="db6e9633-1b44-409b-9b19-f4d57d84c9ba">
+      <con:settings/>
+      <con:parameters/>
+      <con:method name="Cats" id="1bf82bac-79c5-4623-bbd4-4f9b8b15acd0" method="GET">
+        <con:settings/>
+        <con:parameters>
+          <con:parameter required="true">
+            <con:name>tags</con:name>
+            <con:value/>
+            <con:style>QUERY</con:style>
+            <con:default/>
+          </con:parameter>
+        </con:parameters>
+        <con:representation type="RESPONSE">
+          <con:mediaType>application/json</con:mediaType>
+          <con:status>200</con:status>
+          <con:params/>
+          <con:element>Response</con:element>
+        </con:representation>
+        <con:request name="Request 1" id="99714938-ed71-4536-8743-0aac9bbfa915" mediaType="application/json">
+          <con:settings>
+            <con:setting id="com.eviware.soapui.impl.wsdl.WsdlRequest@request-headers">&lt;xml-fragment/></con:setting>
+          </con:settings>
+          <con:endpoint>https://cataas.com</con:endpoint>
+          <con:request/>
+          <con:originalUri>https://cataas.com/api/cats</con:originalUri>
+          <con:credentials>
+            <con:selectedAuthProfile>No Authorization</con:selectedAuthProfile>
+            <con:authType>No Authorization</con:authType>
+          </con:credentials>
+          <con:jmsConfig JMSDeliveryMode="PERSISTENT"/>
+          <con:parameters>
+            <con:entry key="tags" value=""/>
+          </con:parameters>
+          <con:parameterOrder>
+            <con:entry>tags</con:entry>
+          </con:parameterOrder>
+        </con:request>
+        <con:request name="Request2" id="99714938-ed71-4536-8743-0aac9bbfa915" mediaType="application/json">
+          <con:settings>
+            <con:setting id="com.eviware.soapui.impl.wsdl.WsdlRequest@request-headers">&lt;xml-fragment/></con:setting>
+          </con:settings>
+          <con:endpoint>https://cataas.com</con:endpoint>
+          <con:request/>
+          <con:originalUri>https://cataas.com/api/cats</con:originalUri>
+          <con:credentials>
+            <con:selectedAuthProfile>No Authorization</con:selectedAuthProfile>
+            <con:authType>No Authorization</con:authType>
+          </con:credentials>
+          <con:jmsConfig JMSDeliveryMode="PERSISTENT"/>
+          <con:parameters>
+            <con:entry key="tags" value="funny"/>
+          </con:parameters>
+          <con:parameterOrder>
+            <con:entry>tags</con:entry>
+          </con:parameterOrder>
+        </con:request>
+      </con:method>
+    </con:resource>
+  </con:interface>
+  <con:testSuite id="36e71994-6f63-4fe3-9717-9c4432eeb996" name="Test Suite 1">
+    <con:settings id="36e0857f-b03d-4054-8f88-7c342d928353"/>
+    <con:runType>SEQUENTIAL</con:runType>
+    <con:testCase id="f30cb490-4d8e-4ac3-95c3-00c105845cba" discardOkResults="false" failOnError="false" failTestCaseOnErrors="true" keepSession="false" name="Test Case 1" searchProperties="true" timeout="0">
+      <con:settings>
+        <con:setting id="IncludeOverview">true</con:setting>
+        <con:setting id="IncludeResults">true</con:setting>
+        <con:setting id="FlowLayout">false</con:setting>
+        <con:setting id="ErrorDetails">true</con:setting>
+        <con:setting id="IncludeCoverage">true</con:setting>
+      </con:settings>
+      <con:testStep type="restrequest" name="REST Request" id="cd1651a6-9a65-4783-8344-2fd9e5de659c">
+        <con:settings/>
+        <con:config service="https://cataas.com" resourcePath="/api/cats" methodName="Cats" xsi:type="con:RestRequestStep" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+          <con:restRequest name="REST Request" id="99714938-ed71-4536-8743-0aac9bbfa915" mediaType="application/json">
+            <con:settings>
+              <con:setting id="com.eviware.soapui.impl.wsdl.WsdlRequest@request-headers">&lt;xml-fragment/></con:setting>
+            </con:settings>
+            <con:endpoint>https://cataas.com</con:endpoint>
+            <con:request/>
+            <con:originalUri>https://cataas.com/api/cats</con:originalUri>
+            <con:assertion type="Valid HTTP Status Codes" id="0bd5a24a-80a7-4d9e-9594-50c7e531bddb" name="Valid HTTP Status Codes">
+              <con:settings/>
+              <con:configuration>
+                <codes>200</codes>
+              </con:configuration>
+            </con:assertion>
+            <con:credentials>
+              <con:selectedAuthProfile>No Authorization</con:selectedAuthProfile>
+              <con:authType>No Authorization</con:authType>
+            </con:credentials>
+            <con:jmsConfig JMSDeliveryMode="PERSISTENT"/>
+            <con:parameters>
+              <con:entry key="tags" value=""/>
+            </con:parameters>
+            <con:parameterOrder>
+              <con:entry>tags</con:entry>
+            </con:parameterOrder>
+          </con:restRequest>
+        </con:config>
+      </con:testStep>
+      <con:testStep type="restrequest" name="REST Request 2" id="fa777e34-0b5d-4861-9239-af29b6306f91">
+        <con:settings/>
+        <con:config service="https://cataas.com" resourcePath="/api/cats" methodName="Cats" xsi:type="con:RestRequestStep" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+          <con:restRequest name="REST Request 2" id="99714938-ed71-4536-8743-0aac9bbfa915" mediaType="application/json">
+            <con:settings>
+              <con:setting id="com.eviware.soapui.impl.wsdl.WsdlRequest@request-headers">&lt;xml-fragment/></con:setting>
+            </con:settings>
+            <con:endpoint>https://cataas.com</con:endpoint>
+            <con:request/>
+            <con:originalUri>https://cataas.com/api/cats</con:originalUri>
+            <con:assertion type="Valid HTTP Status Codes" id="85582272-66c0-47eb-b225-2aff9760bbaf" name="Valid HTTP Status Codes">
+              <con:settings/>
+              <con:configuration>
+                <codes>200</codes>
+              </con:configuration>
+            </con:assertion>
+            <con:credentials>
+              <con:selectedAuthProfile>No Authorization</con:selectedAuthProfile>
+              <con:authType>No Authorization</con:authType>
+            </con:credentials>
+            <con:jmsConfig JMSDeliveryMode="PERSISTENT"/>
+            <con:parameters>
+              <con:entry key="tags" value="funny"/>
+            </con:parameters>
+            <con:parameterOrder>
+              <con:entry>tags</con:entry>
+            </con:parameterOrder>
+          </con:restRequest>
+        </con:config>
+      </con:testStep>
+      <con:testStep type="restrequest" name="Testassertion" id="6fa9714d-bc99-4919-8358-1334b681e781">
+        <con:settings/>
+        <con:config service="https://cataas.com" resourcePath="/api/cats" methodName="Cats" xsi:type="con:RestRequestStep" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+          <con:restRequest name="Testassertion" id="99714938-ed71-4536-8743-0aac9bbfa915" mediaType="application/json">
+            <con:settings>
+              <con:setting id="com.eviware.soapui.impl.wsdl.WsdlRequest@request-headers">&lt;xml-fragment/></con:setting>
+            </con:settings>
+            <con:endpoint>https://cataas.com</con:endpoint>
+            <con:request/>
+            <con:originalUri>https://cataas.com/api/cats</con:originalUri>
+            <con:assertion type="Valid HTTP Status Codes" id="5bdab853-e9d2-48da-9c60-516fd1f162a8" name="Valid HTTP Status Codes">
+              <con:settings/>
+              <con:configuration>
+                <codes>200</codes>
+              </con:configuration>
+            </con:assertion>
+            <con:credentials>
+              <con:selectedAuthProfile>No Authorization</con:selectedAuthProfile>
+              <con:authType>No Authorization</con:authType>
+            </con:credentials>
+            <con:jmsConfig JMSDeliveryMode="PERSISTENT"/>
+            <con:parameters>
+              <con:entry key="tags" value="funny"/>
+            </con:parameters>
+            <con:parameterOrder>
+              <con:entry>tags</con:entry>
+            </con:parameterOrder>
+          </con:restRequest>
+        </con:config>
+      </con:testStep>
+      <con:properties/>
+      <con:reportParameters/>
+      <con:breakPoints>
+        <con:testStepId>cd1651a6-9a65-4783-8344-2fd9e5de659c</con:testStepId>
+        <con:status>NONE</con:status>
+        <con:properties/>
+      </con:breakPoints>
+      <con:breakPoints>
+        <con:testStepId>fa777e34-0b5d-4861-9239-af29b6306f91</con:testStepId>
+        <con:status>NONE</con:status>
+        <con:properties/>
+      </con:breakPoints>
+    </con:testCase>
+    <con:properties/>
+    <con:reportParameters/>
+  </con:testSuite>
+  <con:requirements/>
+  <con:properties/>
+  <con:wssContainer/>
+  <con:databaseConnectionContainer/>
+  <con:jmsConnectionContainer/>
+  <con:oAuth2ProfileContainer>
+    <con:oAuth2Profile>
+      <con:name>test1</con:name>
+      <con:type>OAuth 2.0</con:type>
+      <con:accessTokenPosition>HEADER</con:accessTokenPosition>
+      <con:oAuth2Flow>IMPLICIT_GRANT</con:oAuth2Flow>
+      <con:refreshAccessTokenMethod>AUTOMATIC</con:refreshAccessTokenMethod>
+      <con:jwtConfiguration/>
+      <con:responseType>id_token</con:responseType>
+    </con:oAuth2Profile>
+  </con:oAuth2ProfileContainer>
+  <con:oAuth1ProfileContainer/>
+  <con:reporting>
+    <con:xmlTemplates/>
+    <con:parameters/>
+  </con:reporting>
+  <con:eventHandlers type="RequestFilter.filterRequest" name="RequestFilter.filterRequest">
+    <con:script>// Sample event script to add custom HTTP header to all outgoing REST, SOAP and HTTP(S) calls
+// This code is often used for adding custom authentication to ReadyAPI functional tests
+
+// If hardcoding the token, uncomment and change line 5
+// token = '4567'
+
+// If your token is parameterized in Project level custom property, uncomment line 8
+// token = request.parent.testCase.testSuite.project.getProperty('auth_token').getValue()
+
+// To modify all outgoing calls, remove comments from lines 11 to 16
+// headers = request.requestHeaders
+// if (headers.containsKey('auth_token2') == false) {
+//   headers.put('auth_token2', token)
+//   request.requestHeaders = headers
+// }</con:script>
+  </con:eventHandlers>
+  <con:eventHandlers type="TestRunListener.afterStep" name="TestRunListener.afterStep">
+    <con:script>// Save all test step results into files
+// Change the directory path in line 5 to a location where you want to store details
+// then uncomment lines 5 to 10
+
+// filePath = 'C:\\tempOutputDirectory\\'
+// fos = new java.io.FileOutputStream(filePath + testStepResult.testStep.label + '.txt', true)
+// pw = new java.io.PrintWriter(fos)
+// testStepResult.writeTo(pw)
+// pw.close()
+// fos.close()</con:script>
+  </con:eventHandlers>
+  <con:authRepository>
+    <con:oAuth20AuthEntry>
+      <con:name>test1</con:name>
+      <con:type>OAuth 2.0</con:type>
+      <con:accessTokenPosition>HEADER</con:accessTokenPosition>
+      <con:oAuth2Flow>IMPLICIT_GRANT</con:oAuth2Flow>
+      <con:refreshAccessTokenMethod>AUTOMATIC</con:refreshAccessTokenMethod>
+      <con:jwtConfiguration/>
+      <con:responseType>id_token</con:responseType>
+    </con:oAuth20AuthEntry>
+  </con:authRepository>
+  <con:tags/>
+</con:soapui-project>
